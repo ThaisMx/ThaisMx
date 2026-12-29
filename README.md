@@ -1,29 +1,31 @@
-### Hey there! 🚀
+<img src="assets/header.svg" alt="Thais Maximiana, software engineer. AI products and automation." width="100%">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maximiana/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thaismaximiana_/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/maximiana/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/thaismaximiana_/)
 
-![Tatá's GitHub stats](https://github-readme-stats.vercel.app/api?username=ThaisMx&show_icons=true&theme=transparent)<br/>
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ThaisMx&layout=compact&langs_count=7&theme=transparent)](https://github.com/ThaisMx/github-readme-stats)
+Hi, I'm Thais 👋 I have a degree in Software Engineering and a background in CRM and marketing, so I work on both sides: the product and the business behind it.
 
----
+### What I build
 
-## ⚡ Tech stack I bounce with daily
+- **AI platforms:** specialized agents, image, video and voice generation, with credits and subscriptions
+- **Learning platforms:** multi-tenant member areas with video, exams, certificates and payment integrations
+- **Customer operations:** AI support on WhatsApp, CRM pipelines, refund and retention analytics
+- **Sales funnels:** landing pages, quizzes and checkout automations
 
-<div style="display: inline_block"><br/>
-  <img align="center" alt="NodeJS" src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white">
-  <img align="center" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white">
-  <img align="center" alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img align="center" alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E">
-  <img align="center" alt="Python" src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white">
-  <img align="center" alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-</div>
+### Tech stack
 
----
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0EA5E9?style=flat-square&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## 🌟 About me
-- 🎓 Software Engineering student  
-- 📊 CRM Analyst at a high-performing marketing agency  
-- 🤖 Passionate about **AI, copywriting, and automation**  
-- 🔥 Strategic, creative and always leveling up  
+### 2026 in code
+
+<img src="assets/stats.svg" alt="My 2026 on GitHub: contributions, active days, active projects and languages" width="100%">
+
+<sub>Most of my recent work is in private repositories.</sub>
